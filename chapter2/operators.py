@@ -13,3 +13,9 @@ print(b)
 
 
 #Comparison operators:
+d=5<4
+print(d)
+
+#logical operators:
+e= True or False
+print(e)
