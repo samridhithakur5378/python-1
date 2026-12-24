@@ -1,0 +1,12 @@
+marks=[]
+m1=int(input("enter marks here"))
+marks.append(m1)
+m2=int(input("enter marks here"))
+marks.append(m2)
+m3=int(input("enter marks here"))
+marks.append(m3)
+m4=int(input("enter marks here"))
+marks.append(m4)
+m5=int(input("enter marks here"))
+marks.append(m5)
+print(marks)
