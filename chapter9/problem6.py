@@ -1,2 +1,7 @@
 with open("chapter9/log.txt") as f:
-  f.read()
+  content=f.read()
+
+if("python" in content):
+  print("Yes python is present")
+else:
+  print("no , python is not present")
